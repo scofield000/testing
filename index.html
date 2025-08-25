@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Silvergate Insurance – Protect What Matters</title>
+  <meta name="description" content="Comprehensive insurance to protect what matters most—auto, home, and business." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef8ff', 100: '#d9efff', 200: '#b6e0ff', 300: '#86cbff', 400: '#54b2ff',
+              500: '#2a98ff', 600: '#0f7de6', 700: '#0964b8', 800: '#0a4d8d', 900: '#0a3e70'
+            },
+            ink: '#0b1320'
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(2, 12, 27, 0.08)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{ --ring: 0 0 0 6px rgba(42,152,255,0.15) }
+    html{ scroll-behavior:smooth }
+    body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji" }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Skip link -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:bg-white focus:text-ink focus:px-4 focus:py-2 focus:rounded-xl focus:shadow-soft">Skip to content</a>
+
+  <!-- Top bar -->
+  <div class="w-full bg-slate-50 text-slate-600 text-sm">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 grid grid-cols-1 md:grid-cols-3 gap-2 items-center">
+      <p class="hidden md:block">Trusted protection for families & businesses</p>
+      <p class="justify-self-center">24/7 Claims: <a href="#claims" class="font-semibold text-primary-700 hover:text-primary-800">+1 (800) 000‑0000</a></p>
+      <p class="justify-self-end hidden md:block">Email: <a class="underline hover:no-underline" href="mailto:support@silvergateinsurance.com">support@silvergateinsurance.com</a></p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-3" aria-label="Silvergate Insurance home">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-primary-600 text-white font-black">S</span>
+          <span class="font-extrabold tracking-tight text-xl text-ink">Silvergate Insurance</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#products" class="hover:text-primary-700">Products</a>
+          <a href="#why" class="hover:text-primary-700">Why Silvergate</a>
+          <a href="#guides" class="hover:text-primary-700">Guides</a>
+          <a href="#about" class="hover:text-primary-700">About</a>
+          <a href="#contact" class="hover:text-primary-700">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#login" class="px-4 py-2 rounded-xl hover:bg-slate-100">Log in</a>
+          <a href="#quote" class="px-4 py-2 rounded-xl bg-primary-600 text-white font-semibold shadow-soft hover:bg-primary-700 focus:outline-none focus:[box-shadow:var(--ring)]">Get a Quote</a>
+        </div>
+
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-300 hover:bg-slate-100" aria-label="Open menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="px-4 py-3 space-y-2 text-sm">
+        <a href="#products" class="block py-2">Products</a>
+        <a href="#why" class="block py-2">Why Silvergate</a>
+        <a href="#guides" class="block py-2">Guides</a>
+        <a href="#about" class="block py-2">About</a>
+        <a href="#contact" class="block py-2">Contact</a>
+        <div class="pt-2 flex gap-2">
+          <a href="#login" class="flex-1 text-center px-4 py-2 rounded-xl border border-slate-300">Log in</a>
+          <a href="#quote" class="flex-1 text-center px-4 py-2 rounded-xl bg-primary-600 text-white font-semibold">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-slate-50 via-white to-primary-50"></div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-50 text-primary-700 text-xs font-semibold ring-1 ring-primary-200">Rated Excellent • 24/7 Claims</span>
+        <h1 class="mt-5 text-4xl sm:text-5xl font-extrabold tracking-tight text-ink">Insurance that fits your life.</h1>
+        <p class="mt-4 text-lg text-slate-600 max-w-xl">From auto and home to small business, get flexible coverage and fast, friendly support—so you can focus on what matters most.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#quote" class="px-6 py-3 rounded-2xl bg-primary-600 text-white font-semibold shadow-soft hover:bg-primary-700 focus:outline-none focus:[box-shadow:var(--ring)]">Get a quick quote</a>
+          <a href="#products" class="px-6 py-3 rounded-2xl border border-slate-300 hover:bg-slate-100">Explore products</a>
+        </div>
+        <div class="mt-10 flex items-center gap-6 text-sm text-slate-500">
+          <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-emerald-500"></span> Instant certificates</div>
+          <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-emerald-500"></span> Same‑day coverage</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="relative mx-auto max-w-xl">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1400&auto=format&fit=crop" alt="Happy family reviewing insurance policy" class="rounded-3xl shadow-soft">
+          <div class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-soft p-4 w-64">
+            <p class="text-sm font-semibold text-ink">Average savings</p>
+            <p class="text-3xl font-extrabold text-primary-700">$482<span class="text-slate-400 text-base font-semibold">/yr</span></p>
+            <p class="text-xs text-slate-500 mt-1">Compared to market rates. Not a guarantee.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust badges -->
+  <section class="py-10 border-y border-slate-200 bg-white/50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-8 opacity-80">
+      <img class="h-8" src="https://dummyimage.com/120x32/ebedf0/7a7a7a&text=AM+Best" alt="AM Best" />
+      <img class="h-8" src="https://dummyimage.com/120x32/ebedf0/7a7a7a&text=BBB+A%2B" alt="BBB A+" />
+      <img class="h-8" src="https://dummyimage.com/120x32/ebedf0/7a7a7a&text=NAIC" alt="NAIC" />
+      <img class="h-8" src="https://dummyimage.com/120x32/ebedf0/7a7a7a&text=Trustpilot" alt="Trustpilot" />
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-20 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-ink">Coverage for every stage</h2>
+          <p class="mt-2 text-slate-600 max-w-2xl">Simple, customizable protection for drivers, homeowners, renters, and small businesses.</p>
+        </div>
+        <a href="#quote" class="hidden sm:inline-flex px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100">Compare quotes</a>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Auto -->
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-soft hover:shadow-lg transition">
+          <div class="h-10 w-10 rounded-xl bg-primary-600/10 text-primary-700 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M3.5 12l1.72-4.31A3 3 0 018.02 6h7.96a3 3 0 012.8 1.69L20.5 12m-17 0h17m-17 0v3a2 2 0 002 2h1m14-5v3a2 2 0 01-2 2h-1m-12 0a2 2 0 100 4 2 2 0 000-4zm12 0a2 2 0 100 4 2 2 0 000-4z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold">Auto Insurance</h3>
+          <p class="mt-2 text-sm text-slate-600">Liability, collision, comprehensive, roadside, and more.</p>
+          <a href="#quote" class="mt-4 inline-flex items-center gap-2 text-primary-700 font-semibold">Get a quote <span aria-hidden>→</span></a>
+        </article>
+
+        <!-- Home -->
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-soft hover:shadow-lg transition">
+          <div class="h-10 w-10 rounded-xl bg-primary-600/10 text-primary-700 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M3 10.5l9-7 9 7V20a2 2 0 01-2 2h-4v-6H9v6H5a2 2 0 01-2-2v-9.5z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold">Home Insurance</h3>
+          <p class="mt-2 text-sm text-slate-600">Dwelling, personal property, liability, loss of use.</p>
+          <a href="#quote" class="mt-4 inline-flex items-center gap-2 text-primary-700 font-semibold">Get a quote <span aria-hidden>→</span></a>
+        </article>
+
+        <!-- Renters -->
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-soft hover:shadow-lg transition">
+          <div class="h-10 w-10 rounded-xl bg-primary-600/10 text-primary-700 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M4 10l8-6 8 6v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold">Renters Insurance</h3>
+          <p class="mt-2 text-sm text-slate-600">Protect your belongings with low monthly rates.</p>
+          <a href="#quote" class="mt-4 inline-flex items-center gap-2 text-primary-700 font-semibold">Get a quote <span aria-hidden>→</span></a>
+        </article>
+
+        <!-- Business -->
+        <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-soft hover:shadow-lg transition">
+          <div class="h-10 w-10 rounded-xl bg-primary-600/10 text-primary-700 flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5"><path d="M3 4a1 1 0 011-1h16a1 1 0 011 1v14a2 2 0 01-2 2H5a2 2 0 01-2-2V4zM7 7h10v3H7V7zm0 5h10v3H7v-3z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold">Business Insurance</h3>
+          <p class="mt-2 text-sm text-slate-600">General liability, BOP, workers’ comp, professional.</p>
+          <a href="#quote" class="mt-4 inline-flex items-center gap-2 text-primary-700 font-semibold">Get a quote <span aria-hidden>→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section id="why" class="py-20 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold text-ink">Built for speed. Loved for service.</h2>
+          <p class="mt-3 text-slate-600">File claims in minutes, manage policies online, and talk to licensed experts when you need a human touch.</p>
+          <dl class="mt-8 grid sm:grid-cols-2 gap-6">
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-soft">
+              <dt class="font-semibold">Fast claims</dt>
+              <dd class="mt-1 text-sm text-slate-600">Most claims initiated in under 5 minutes.</dd>
+            </div>
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-soft">
+              <dt class="font-semibold">Transparent pricing</dt>
+              <dd class="mt-1 text-sm text-slate-600">No hidden fees, ever.</dd>
+            </div>
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-soft">
+              <dt class="font-semibold">Bundle & save</dt>
+              <dd class="mt-1 text-sm text-slate-600">Discounts when you combine policies.</dd>
+            </div>
+            <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-soft">
+              <dt class="font-semibold">Nationwide support</dt>
+              <dd class="mt-1 text-sm text-slate-600">Licensed agents across the country.</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="relative">
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft">
+            <h3 class="text-lg font-semibold">Get your personalized quote</h3>
+            <form class="mt-4 grid gap-4">
+              <label class="text-sm">
+                <span class="block text-slate-700 mb-1">ZIP / Postal code</span>
+                <input type="text" inputmode="numeric" placeholder="e.g. 94016" class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600" />
+              </label>
+              <label class="text-sm">
+                <span class="block text-slate-700 mb-1">Coverage type</span>
+                <select class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600">
+                  <option>Auto</option>
+                  <option>Home</option>
+                  <option>Renters</option>
+                  <option>Business</option>
+                </select>
+              </label>
+              <label class="text-sm">
+                <span class="block text-slate-700 mb-1">Email</span>
+                <input type="email" placeholder="you@example.com" class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600" />
+              </label>
+              <button type="button" class="mt-2 inline-flex justify-center items-center gap-2 rounded-2xl bg-primary-600 px-5 py-3 font-semibold text-white hover:bg-primary-700 focus:outline-none focus:[box-shadow:var(--ring)]">See my rate</button>
+              <p class="text-xs text-slate-500">By clicking, you agree to our <a href="#" class="underline">Privacy Policy</a>.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section id="guides" class="py-20 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-ink">Insurance guides</h2>
+          <p class="mt-2 text-slate-600">Clear, jargon‑free explainers to help you choose the right coverage.</p>
+        </div>
+        <a href="#" class="hidden sm:inline-flex px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100">View all</a>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-soft">
+          <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=1400&auto=format&fit=crop" alt="Car on a road" class="h-44 w-full object-cover" />
+          <div class="p-6">
+            <h3 class="font-semibold">How auto deductibles work</h3>
+            <p class="mt-2 text-sm text-slate-600">Understand deductibles and how they impact your premium.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-primary-700 font-semibold">Read guide →</a>
+          </div>
+        </article>
+        <article class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-soft">
+          <img src="https://images.unsplash.com/photo-1507081323647-4d250478b919?q=80&w=1400&auto=format&fit=crop" alt="House exterior" class="h-44 w-full object-cover" />
+          <div class="p-6">
+            <h3 class="font-semibold">Home insurance 101</h3>
+            <p class="mt-2 text-sm text-slate-600">Coverages, exclusions, and tips to save without gaps.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-primary-700 font-semibold">Read guide →</a>
+          </div>
+        </article>
+        <article class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-soft">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1400&auto=format&fit=crop" alt="Team meeting" class="h-44 w-full object-cover" />
+          <div class="p-6">
+            <h3 class="font-semibold">Small business essentials</h3>
+            <p class="mt-2 text-sm text-slate-600">What a BOP includes and when you need extra cover.</p>
+            <a href="#" class="mt-3 inline-flex items-center gap-2 text-primary-700 font-semibold">Read guide →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-ink">Our customers say it best</h2>
+        <p class="mt-2 text-slate-600">Real stories from policyholders who switched and saved.</p>
+      </div>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+          <blockquote class="text-slate-700">“Claim filed in five minutes, paid in three days. Couldn’t be happier.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Jordan P.</figcaption>
+        </figure>
+        <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+          <blockquote class="text-slate-700">“Saved $32/month bundling auto and renters.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Amina R.</figcaption>
+        </figure>
+        <figure class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+          <blockquote class="text-slate-700">“The online portal is super easy—even for my dad.”</blockquote>
+          <figcaption class="mt-4 text-sm text-slate-500">— Luis M.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-white">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-ink">Frequently asked questions</h2>
+        <p class="mt-2 text-slate-600">Everything you need to know about policies, billing, and claims.</p>
+      </div>
+      <div class="mt-10 grid gap-4">
+        <details class="group rounded-2xl border border-slate-200 p-6 open:shadow-soft">
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-ink">How fast can I get coverage?
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">Most customers can start same‑day once the first payment is made and required info is verified.</p>
+        </details>
+        <details class="group rounded-2xl border border-slate-200 p-6">
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-ink">Can I manage my policy online?
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">Yes—download ID cards, update drivers, file claims, and more in the customer portal.</p>
+        </details>
+        <details class="group rounded-2xl border border-slate-200 p-6">
+          <summary class="flex cursor-pointer items-center justify-between font-semibold text-ink">Do you offer discounts?
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">We offer safe‑driver, multi‑policy, pay‑in‑full, and home security discounts where eligible.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Contact -->
+  <section id="about" class="py-20 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-start">
+      <div>
+        <h2 class="text-3xl font-extrabold text-ink">About Silvergate</h2>
+        <p class="mt-3 text-slate-600">We’re on a mission to make insurance simple, fair, and useful. Our licensed team is here to help you choose the right protection—without the jargon.</p>
+        <ul class="mt-6 space-y-3 text-slate-700 list-disc ml-5">
+          <li>Licensed agents in all 50 states (US)</li>
+          <li>Fast digital quotes</li>
+          <li>Secure payments & privacy by default</li>
+        </ul>
+      </div>
+      <div id="contact" class="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft">
+        <h3 class="text-lg font-semibold">Contact us</h3>
+        <div class="mt-4 grid sm:grid-cols-2 gap-6 text-sm">
+          <div>
+            <p class="text-slate-500">Phone</p>
+            <a class="font-semibold text-ink" href="tel:+18000000000">+1 (800) 000‑0000</a>
+          </div>
+          <div>
+            <p class="text-slate-500">Email</p>
+            <a class="font-semibold text-ink" href="mailto:support@silvergateinsurance.com">support@silvergateinsurance.com</a>
+          </div>
+          <div class="sm:col-span-2">
+            <p class="text-slate-500">Address</p>
+            <p class="font-semibold text-ink">123 Market Street, Suite 500, San Francisco, CA</p>
+          </div>
+        </div>
+        <form class="mt-6 grid gap-4">
+          <input type="text" placeholder="Full name" class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600" />
+          <input type="email" placeholder="Email address" class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600" />
+          <textarea rows="4" placeholder="How can we help?" class="w-full rounded-xl border-slate-300 focus:border-primary-600 focus:ring-primary-600"></textarea>
+          <button type="button" class="inline-flex justify-center rounded-2xl bg-primary-600 px-5 py-3 font-semibold text-white hover:bg-primary-700 focus:outline-none focus:[box-shadow:var(--ring)]">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-primary-600 text-white font-black">S</span>
+          <span class="font-extrabold tracking-tight text-lg text-ink">Silvergate Insurance</span>
+        </div>
+        <p class="mt-4 text-sm text-slate-600">© <span id="year"></span> Silvergate Insurance. All rights reserved.</p>
+      </div>
+      <nav class="text-sm">
+        <p class="font-semibold text-ink">Products</p>
+        <ul class="mt-3 space-y-2 text-slate-600">
+          <li><a href="#products" class="hover:text-primary-700">Auto</a></li>
+          <li><a href="#products" class="hover:text-primary-700">Home</a></li>
+          <li><a href="#products" class="hover:text-primary-700">Renters</a></li>
+          <li><a href="#products" class="hover:text-primary-700">Business</a></li>
+        </ul>
+      </nav>
+      <nav class="text-sm">
+        <p class="font-semibold text-ink">Company</p>
+        <ul class="mt-3 space-y-2 text-slate-600">
+          <li><a href="#about" class="hover:text-primary-700">About</a></li>
+          <li><a href="#guides" class="hover:text-primary-700">Guides</a></li>
+          <li><a href="#contact" class="hover:text-primary-700">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="text-sm">
+        <p class="font-semibold text-ink">Legal</p>
+        <ul class="mt-3 space-y-2 text-slate-600">
+          <li><a href="#" class="hover:text-primary-700">Licensing</a></li>
+          <li><a href="#" class="hover:text-primary-700">Privacy</a></li>
+          <li><a href="#" class="hover:text-primary-700">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Year stamp
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    const btn = document.getElementById('menuBtn');
+    const nav = document.getElementById('mobileNav');
+    btn?.addEventListener('click', () => {
+      const open = nav.classList.contains('hidden');
+      nav.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>
